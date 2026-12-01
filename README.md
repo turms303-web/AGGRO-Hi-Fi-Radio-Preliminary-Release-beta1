@@ -1,4 +1,5 @@
-<img width="1024" height="1024" alt="logo_bordeaux_crema_trasparente" src="https://github.com/user-attachments/assets/b7fd40bf-be6b-4da4-b621-0e9bf794a2aa" />
+<img width="461" height="461" alt="logo1" src="https://github.com/user-attachments/assets/532462b2-7751-4bdf-9aaa-bc1f41e40c40" />
+
 
 
 
