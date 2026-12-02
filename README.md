@@ -1,9 +1,9 @@
-<img width="461" height="461" alt="logo1" src="https://github.com/user-attachments/assets/532462b2-7751-4bdf-9aaa-bc1f41e40c40" />
+<img width="358" height="358" alt="logo1" src="https://github.com/user-attachments/assets/e75966c6-b2a2-49d9-9476-1228556a4b82" />
 
 
 
 
-# AGGRO-Radio-Preliminary-Release-beta1 no fully functional
+# AGGRO-Radio-Preliminary-Release-beta1 not fully functional
 
 # 🧬 ⚓ AGGRO RADIO — Audio Control Center Avanzato per PipeWire e Trasmissioni Radio
 
